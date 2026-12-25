@@ -3,6 +3,7 @@ class Syncope < Formula
   homepage "https://github.com/glpecile/syncope"
   url "https://github.com/glpecile/syncope/releases/download/v0.1.0/syncope-0.1.0-aarch64-apple-darwin.tar.gz"
   sha256 "13d699b5fefb6ca832bf946732fd83d353cd9225bc9f31b16cb5ef759eaa828d"
+  license "MIT"
 
   depends_on arch: :arm64
   depends_on "ffmpeg"
