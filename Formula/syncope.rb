@@ -1,8 +1,8 @@
 class Syncope < Formula
   desc "Find flicker in screen recordings"
   homepage "https://github.com/glpecile/syncope"
-  url "https://github.com/glpecile/syncope/releases/download/v0.1.1/syncope-0.1.1-aarch64-apple-darwin.tar.gz"
-  sha256 "82050ccd4296f04bd5bbd8c830e0c03d99a613ef6f06a03707edcafbd1e6ab01"
+  url "https://github.com/glpecile/syncope/releases/download/v0.1.2/syncope-0.1.2-aarch64-apple-darwin.tar.gz"
+  sha256 "48f50ad19a41d154921ee16e3a879f00ea0bf8966b5d36b0fd271e0f3c8e1b8b"
   license "MIT"
 
   depends_on arch: :arm64
